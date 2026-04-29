@@ -5,6 +5,7 @@ void main() {
   testWidgets('loads client login screen', (WidgetTester tester) async {
     await tester.pumpWidget(const NotiflowApp());
 
-    expect(find.text('Login cliente'), findsOneWidget);
+    expect(find.text('Sistema de Tramites'), findsOneWidget);
+    expect(find.text('Acceso Cliente'), findsOneWidget);
   });
 }

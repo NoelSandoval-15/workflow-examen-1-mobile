@@ -5,6 +5,6 @@ class AuthService {
     required String email,
     required String password,
   }) async {
-    return null;
+    return const ClientUser(id: '1', name: 'Juan', email: 'admin@gmail.com');
   }
 }
